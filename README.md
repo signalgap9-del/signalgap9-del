@@ -1,10 +1,10 @@
 # Yunseop Im
 
-Full-stack and backend engineer building production **AI agents**, **RAG pipelines**, and **on-prem LLM serving** systems.
+Applied AI Engineer building production **agentic AI**, **agent harnesses**, **solver-verified 2D/3D CAD & PLM agents**, and **LLM post-training / evaluation** systems.
 
-Right now I build workflow backends and the AI agent layer for a manufacturing PLM platform: revision-safe engineering data models, hybrid retrieval and knowledge-graph grounding over 20,000+ technical documents, and LLM inference on customer GPUs (`SGLang`) where engineering data cannot leave the site.
+Right now I own the AI agent layer of a manufacturing PLM platform on customer **NVIDIA Blackwell GPUs** (`SGLang` / `vLLM`): a multi-step, MCP-based agent harness where agents operate 2D/3D CAD and PLM tools directly for design changes, multi-view BOM change propagation, and revision control. Because physical engineering lacks a compiler oracle, I build Python solver verification pipelines checking geometric interference, contact, and constraint integrity on AI-modified CAD models. I also own post-training end to end (dataset construction, SFT/LoRA fine-tuning of Thinking Machines' Inkling 2 MoE, and custom benchmarks/evals gating releases), hybrid RAG + knowledge-graph retrieval over 20,000+ drawings, BOMs, and revision histories with part-level citations, and shipped mechanical engineering and wire harness modules.
 
-Outside day-to-day product work, I built and run a real-time multimodal AI agent SaaS on Cloudflare Workers and Durable Objects (MCP tool execution, per-tenant RAG, and idempotent multi-provider billing), contributed bug fixes to [NVIDIA/NVSentinel](https://github.com/NVIDIA/NVSentinel/pulls?q=is%3Apr+author%3Asignalgap9-del), and am completing an M.S. in Computer Science (AI) at Georgia Tech. Most of my public repos and [writing](https://signalgap9-del.github.io/writing/) focus on what makes AI agents and backends dependable in production: tenant isolation, PostgreSQL concurrency, deterministic agent guardrails, and evaluation harnesses.
+Outside product work, I built and operate a real-time multimodal AI agent SaaS on Cloudflare Workers and Durable Objects (MCP tool execution, per-tenant RAG, and idempotent multi-provider billing), contributed bug fixes to [NVIDIA/NVSentinel](https://github.com/NVIDIA/NVSentinel/pulls?q=is%3Apr+author%3Asignalgap9-del), and am completing an M.S. in Computer Science (AI) at Georgia Tech with research in deep learning for structural analysis (from dataset construction through model and training design). I also study open-source CAD agent ecosystems (CADCraft, SolidCraft) and how coding-agent harness patterns transfer to CAD and engineering workflows. Most of my public repos and [writing](https://signalgap9-del.github.io/writing/) focus on what makes AI agents and backends dependable in production: agent harnesses, evaluation suites, tenant isolation, and PostgreSQL concurrency.
 
 [Portfolio](https://signalgap9-del.github.io) · [Writing](https://signalgap9-del.github.io/writing/) · [Resume](https://signalgap9-del.github.io/resume.html) · [LinkedIn](https://www.linkedin.com/in/yunseop-i-207a7215a/) · [signalgap9@gmail.com](mailto:signalgap9@gmail.com)
 
@@ -33,7 +33,7 @@ Outside day-to-day product work, I built and run a real-time multimodal AI agent
 
 ## Stack
 
-Python · TypeScript · Java · React · FastAPI · Node.js · Spring Boot · PostgreSQL · Redis · Kafka · gRPC · Qdrant · Docker · Kubernetes · AWS · GCP · Cloudflare · SGLang · vLLM · MCP · Langfuse
+Python · TypeScript · Java · React · FastAPI · Node.js · Spring Boot · PostgreSQL · Redis · Kafka · gRPC · Qdrant · Docker · Kubernetes · AWS · GCP · Cloudflare · SGLang · vLLM · SFT / LoRA · Inkling 2 · MCP · Langfuse · NVIDIA Blackwell · 2D/3D CAD / PLM
 
 ## Availability & Links
 
