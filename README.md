@@ -14,6 +14,7 @@ I try to make the work tangible: small public artifacts, explicit limitations, r
 
 ## Current focus
 
+- Building **[practicum](https://github.com/signalgap9-del/practicum)**, an offline-first control plane for building and verifying domain-specialized agents: solver tasks, independent verifiers, replayable evidence — extended into a post-training loop where verified failures become training signal, eval gates decide releases, and serving is one OpenAI-compatible adapter.
 - Building **[vericad](https://github.com/signalgap9-del/vericad)**, a verification oracle for CAD-generating agents: geometric constraints become structured feedback for self-repair loops and RLVR-style reward pipelines.
 - Curating **[awesome-applied-ai-agents](https://github.com/signalgap9-del/awesome-applied-ai-agents)**, a working map across agent harnesses, MCP, post-training, RL/RLVR, evaluation, retrieval, and inference serving.
 - Studying how compiler-like feedback loops can transfer from software agents into engineering design, scientific computing, and physical simulation.
@@ -22,6 +23,7 @@ I try to make the work tangible: small public artifacts, explicit limitations, r
 
 ## Selected public artifacts
 
+- **[practicum](https://github.com/signalgap9-del/practicum)** — offline-first control plane for domain-specialized agents: independent verifiers decide correctness (never the solver), evidence is hash-pinned and replayable without provider or network, and a training-loop extension turns verified failures into post-training data with inspect-style eval gates and a single OpenAI-compatible serving port (vllm/sglang/RunPod).
 - **[vericad](https://github.com/signalgap9-del/vericad)** — machine-checkable physical validity for CAD-generating agents on a real CAD kernel: interference, coaxiality, clearance, and insertion checks produce structured verdicts for agent feedback and RLVR reward pipelines.
 - **[awesome-applied-ai-agents](https://github.com/signalgap9-del/awesome-applied-ai-agents)** — a curated map of the applied agent stack: harnesses, MCP, post-training, RL/RLVR, evaluation, retrieval, inference serving, and the Python/Rust infrastructure underneath.
 - **[devin-harness](https://github.com/signalgap9-del/devin-harness)** — an operating layer for agentic repositories: deterministic pre-tool guards, lifecycle hooks, action ledgers, typed review gates, and a production engineering corpus.
