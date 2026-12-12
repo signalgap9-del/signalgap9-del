@@ -1,12 +1,12 @@
 # Hi, I'm Yunseop Im
 
-I build and study **applied AI agents** with a focus on systems that can be checked, measured, and reproduced. The question guiding my work is simple: what helps an agent remain dependable when it enters real-world workflows?
+I build and study **applied AI agents** with a focus on systems that can be checked, measured, and reproduced. The question guiding my work is simple: what helps an agent remain dependable when it enters real-world workflows? My applied domain is **semiconductor equipment manufacturing** — on-premise, air-gapped environments where a wrong agent action can damage physical equipment.
 
 I am currently most interested in the infrastructure around the model:
 
 - agent harnesses, tool use, and repair loops
 - **evaluation**, machine-checkable **verifiers**, and feedback oracles
-- **post-training**, **RL environments**, and data engines that turn failures into training signal
+- **post-training** — SFT/QLoRA, RLVR, and distillation — plus **RL environments** and data engines that turn failures into training signal
 - **inference systems** where latency, cost, memory, and reliability shape product quality
 - **scientific/physical simulation** as ground truth for engineering agents
 
@@ -17,12 +17,14 @@ I try to make the work tangible: small public artifacts, explicit limitations, r
 - Building **[vericad](https://github.com/signalgap9-del/vericad)**, a verification oracle for CAD-generating agents: geometric constraints become structured feedback for self-repair loops and RLVR-style reward pipelines.
 - Curating **[awesome-applied-ai-agents](https://github.com/signalgap9-del/awesome-applied-ai-agents)**, a working map across agent harnesses, MCP, post-training, RL/RLVR, evaluation, retrieval, and inference serving.
 - Studying how compiler-like feedback loops can transfer from software agents into engineering design, scientific computing, and physical simulation.
+- Applying this stack in **semiconductor equipment manufacturing**: agents operating engineering software (CAD/PLM) and high-frequency equipment telemetry (CNC/PLC controllers — FANUC, Mitsubishi), with anomaly detection and ontology-grounded retrieval over manufacturing knowledge.
 - Turning engineering lessons into open, **reproducible artifacts** rather than claim-heavy demos.
 - Mapping how US, European, and Chinese AI organizations frame agentic RL, evaluation, data engines, and deployment infrastructure — then turning those ecosystem signals into concrete build plans.
 
 ## Selected public artifacts
 
 - **[vericad](https://github.com/signalgap9-del/vericad)** — machine-checkable physical validity for CAD-generating agents on a real CAD kernel: interference, coaxiality, clearance, and insertion checks produce structured verdicts for agent feedback and RLVR reward pipelines.
+- **[practicum](https://github.com/signalgap9-del/practicum)** — offline-first control plane for domain-specialized agents: independent oracles, replayable evidence bundles, and a post-training loop spine — verification-filtered datasets, SFT/QLoRA/DPO training, vLLM serving, and strict pass^k promotion gates.
 - **[awesome-applied-ai-agents](https://github.com/signalgap9-del/awesome-applied-ai-agents)** — a curated map of the applied agent stack: harnesses, MCP, post-training, RL/RLVR, evaluation, retrieval, inference serving, and the Python/Rust infrastructure underneath.
 - **[devin-harness](https://github.com/signalgap9-del/devin-harness)** — an operating layer for agentic repositories: deterministic pre-tool guards, lifecycle hooks, action ledgers, typed review gates, and a production engineering corpus.
 - **[graphrag-lab](https://github.com/signalgap9-del/graphrag-lab)** — a dependency-free GraphRAG experiment in pure Python and SQLite, with tests and explicit notes on what is verified versus prototype.
