@@ -1,6 +1,6 @@
 # Hi, I'm Yunseop Im
 
-I build and study **applied AI agents** with a focus on systems that can be checked, measured, and reproduced. The question guiding my work is simple: what helps an agent remain dependable when it enters real-world workflows? My applied domain is **semiconductor equipment manufacturing** — on-premise, air-gapped environments where a wrong agent action can damage physical equipment.
+I build and study **applied AI systems** — agents that can be checked, measured, and reproduced. MS-level ML training (Georgia Institute of Technology / OMSCS), now working toward research-engineer depth in inverse problems, optimization, and neuro-symbolic verification. The question guiding my work is simple: what helps an agent remain dependable when it enters real-world workflows? My applied domain is **semiconductor equipment manufacturing** — on-premise, air-gapped environments where a wrong agent action can damage physical equipment.
 
 I am currently most interested in the infrastructure around the model:
 
@@ -9,6 +9,7 @@ I am currently most interested in the infrastructure around the model:
 - **post-training** — SFT/QLoRA, RLVR, and distillation — plus **RL environments** and data engines that turn failures into training signal
 - **inference systems** where latency, cost, memory, and reliability shape product quality
 - **scientific/physical simulation** as ground truth for engineering agents
+- **operational ontologies** — objects, links, typed actions, SHACL shapes as the oracle layer, MCP-served knowledge graphs — the Palantir/Skywise pattern reimplemented openly
 
 I try to make the work tangible: small public artifacts, explicit limitations, runnable tests, and writing that separates what is measured from what is still a hypothesis. I am based in South Korea, write in English, and enjoy working with international collaborators.
 
@@ -18,7 +19,7 @@ I try to make the work tangible: small public artifacts, explicit limitations, r
 - Building **[vericad](https://github.com/signalgap9-del/vericad)**, a verification oracle for CAD-generating agents: geometric constraints become structured feedback for self-repair loops and RLVR-style reward pipelines.
 - Curating **[awesome-applied-ai-agents](https://github.com/signalgap9-del/awesome-applied-ai-agents)**, a working map across agent harnesses, MCP, post-training, RL/RLVR, evaluation, retrieval, and inference serving.
 - Studying how compiler-like feedback loops can transfer from software agents into engineering design, scientific computing, and physical simulation.
-- Applying this stack in **semiconductor equipment manufacturing**: agents operating engineering software (CAD/PLM) and high-frequency equipment telemetry (CNC/PLC controllers — FANUC, Mitsubishi), with anomaly detection and ontology-grounded retrieval over manufacturing knowledge.
+- Applying this stack in **semiconductor equipment manufacturing**: agents operating engineering software and high-frequency equipment telemetry (CNC/PLC — FANUC, Mitsubishi), ontology-grounded retrieval over manufacturing knowledge (ISA-95/SEMI vocabulary), and inverse-problem-flavored inference over equipment data.
 - Turning engineering lessons into open, **reproducible artifacts** rather than claim-heavy demos.
 - Mapping how US, European, and Chinese AI organizations frame agentic RL, evaluation, data engines, and deployment infrastructure — then turning those ecosystem signals into concrete build plans.
 
