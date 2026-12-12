@@ -44,6 +44,6 @@ I try to make the work tangible: small public artifacts, explicit limitations, r
 
 I enjoy working with people who value clear thinking, measured claims, and kind, direct feedback. If an artifact here is useful — or if you see a way to improve it — I would be glad to hear from you.
 
-[Portfolio](https://signalgap9-del.github.io) · [Writing](https://signalgap9-del.github.io/writing/) · [Resume](https://signalgap9-del.github.io/resume.html) · [LinkedIn](https://www.linkedin.com/in/yunseop-im-207a7215a/) · [Email](mailto:signalgap9@gmail.com)
+[Portfolio](https://signalgap9-del.github.io) · [Writing](https://signalgap9-del.github.io/writing/) · [LinkedIn](https://www.linkedin.com/in/yunseop-im-207a7215a/)
 
 *꾸준히 만들고, 검증하고, 공개합니다.*
