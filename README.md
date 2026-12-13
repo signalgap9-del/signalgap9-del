@@ -15,7 +15,7 @@ I try to make the work tangible: small public artifacts, explicit limitations, r
 
 ## Current focus
 
-- Building **[practicum](https://github.com/signalgap9-del/practicum)**, an open control plane for domain-specialized agents: the solver proposes, independent verifiers decide, evidence is replayable, and verified outcomes become post-training signal.
+- Building **[LISA — Laboratory for Industrial and Scientific Agents](https://github.com/signalgap9-del/lisa)**, an open research lab and verification control plane for AI agents in science and engineering: the solver proposes, independent verifiers decide, evidence is replayable, and verified outcomes become post-training signal.
 - Curating **[awesome-applied-ai-agents](https://github.com/signalgap9-del/awesome-applied-ai-agents)**, a working map across agent harnesses, MCP, post-training, RL/RLVR, evaluation, retrieval, and inference serving.
 - Studying how compiler-like feedback loops transfer from software agents into engineering design, scientific computing, and physical simulation.
 - Applying this stack toward semiconductor equipment manufacturing: agents operating engineering software and equipment data, grounded in operational ontologies rather than free-form retrieval.
@@ -23,7 +23,7 @@ I try to make the work tangible: small public artifacts, explicit limitations, r
 
 ## Selected public artifacts
 
-- **[practicum](https://github.com/signalgap9-del/practicum)** — open control plane for domain-specialized agents: independent verifiers decide correctness (never the solver), evidence is hash-pinned and replayable, and verified outcomes feed a post-training loop.
+- **[LISA](https://github.com/signalgap9-del/lisa)** — Laboratory for Industrial and Scientific Agents: open control plane for domain-specialized agents: independent verifiers decide correctness (never the solver), evidence is hash-pinned and replayable, and verified outcomes feed a post-training loop.
 - **[awesome-applied-ai-agents](https://github.com/signalgap9-del/awesome-applied-ai-agents)** — a curated map of the applied agent stack: harnesses, MCP, post-training, RL/RLVR, evaluation, retrieval, inference serving, and the Python/Rust infrastructure underneath.
 - **[devin-harness](https://github.com/signalgap9-del/devin-harness)** — an operating layer for agentic repositories: deterministic pre-tool guards, lifecycle hooks, action ledgers, typed review gates, and a production engineering corpus.
 - **[graphrag-lab](https://github.com/signalgap9-del/graphrag-lab)** — a dependency-free GraphRAG experiment in pure Python and SQLite, with tests and explicit notes on what is verified versus prototype.
