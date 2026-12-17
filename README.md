@@ -11,4 +11,4 @@ Lead AI Engineer at an AI startup building manufacturing design software. My wor
 - **[US 2026/0212314 A1](https://patents.google.com/patent/US20260212314A1)**, pending patent application. Port-to-inland freight operations support with bounded forecast timing during peak congestion.
 - **[NVIDIA NVSentinel](https://github.com/NVIDIA/NVSentinel)**, open-source contributions. Merged [#1533](https://github.com/NVIDIA/NVSentinel/pull/1533), fixing post-reboot journal scanning in the syslog health monitor, and [#1535](https://github.com/NVIDIA/NVSentinel/pull/1535), adding the HealthEvent data-model reference.
 
-Current research direction: operational ontologies and verified agents for semiconductor equipment operations.
+Current research direction: operational ontologies and verified agents for semiconductor equipment operations — layered verification as first-class infrastructure, from property-based testing and solver-backed oracles to machine-checked evidence.
