@@ -1,6 +1,6 @@
 # Yunseop Im
 
-Lead AI Engineer at an AI startup building manufacturing design software. My work centers on verification-first agent systems, where independent oracles decide correctness and replayable evidence feeds post-training. At the startup I also develop robot-control AI for shipbuilding under a Korean national government-funded R&D program.
+Lead AI Engineer at an AI startup building manufacturing design software. My work centers on verification-first agent systems, where independent oracles decide correctness and replayable evidence feeds post-training. At the startup I also develop robot-control AI for welding in shipbuilding under a Korean national government-funded R&D program.
 
 [Portfolio](https://signalgap9-del.github.io) · [Writing](https://signalgap9-del.github.io/writing/) · [LinkedIn](https://www.linkedin.com/in/yunseop-im-207a7215a/)
 
