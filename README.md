@@ -4,7 +4,7 @@ AI Engineer at **ingkle** — physical AI for semiconductor manufacturing equipm
 
 Independent research direction: verification-first agent systems, where independent oracles decide correctness and replayable evidence feeds post-training.
 
-**Availability:** open to remote contract engagements — agentic AI engineering (EU/UK scope, remote-first)
+**Availability:** open to Applied AI / AI Systems roles in Europe (Germany, Netherlands) and the US — Netherlands orientation-year (Zoekjaar) visa holder, no sponsorship required in NL
 
 [Portfolio](https://signalgap9-del.github.io) · [Writing](https://signalgap9-del.github.io/writing/) · [LinkedIn](https://www.linkedin.com/in/yunseop-im-207a7215a/)
 
