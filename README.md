@@ -1,36 +1,36 @@
 # Yunseop Im
 
-AI Engineer at **ingkle** — physical AI for semiconductor manufacturing equipment under Korean national government-funded R&D programs: fault detection and classification, predictive maintenance, and solver-verified automation over equipment sensor traces.
+AI Engineer (**ingkle**, starting Jan 2027) working on physical AI for semiconductor equipment operations under Korean national government-funded R&D programs — fault detection and classification, predictive maintenance, and solver-verified parameter adjustments over multivariate equipment sensor traces.
 
-Independent research direction: verification-first agent systems, where independent oracles decide correctness and replayable evidence feeds post-training.
+Independent research focuses on **verification-first industrial agent systems**: keeping probabilistic models outside real-time control loops, grounding agent reasoning in standards-first equipment data planes, and requiring independent machine-checkable verification before any model output is acted on or promoted into post-training.
 
-**Availability:** open to Applied AI / AI Systems roles in Europe (Germany, Netherlands) and the US — Netherlands orientation-year (Zoekjaar) visa holder, no sponsorship required in NL
+[Site & Writing](https://signalgap9-del.github.io) · [Research Program](https://signalgap9-del.github.io/research/) · [Resume](https://signalgap9-del.github.io/resume.html) · [LinkedIn](https://www.linkedin.com/in/yunseop-im-207a7215a/)
 
-[Portfolio](https://signalgap9-del.github.io) · [Writing](https://signalgap9-del.github.io/writing/) · [LinkedIn](https://www.linkedin.com/in/yunseop-im-207a7215a/)
+---
 
-## Core stack
+## Research agenda (independent)
 
-**Languages** — Python, TypeScript/JavaScript, Java, SQL
+Orchestration is rapidly commoditizing; the missing layer in industrial and physical AI is an independent proof gate that a self-modifying or tool-using system cannot argue with. My independent program — housed in **[LISA](https://github.com/signalgap9-del/laboratory-for-industrial-and-scientific-agents)** — investigates three concrete questions:
 
-**Post-training** — PyTorch, TRL/PEFT (SFT/QLoRA), DPO correction pairs, verifier-filtered trajectory datasets, golden datasets, pass^k regression gates
+1. **Control-hierarchy placement.** Where learned components earn their place in equipment hierarchies (supervisory diagnosis, excursion triage, offline recipe optimization) and where execution must remain deterministic inside hardware envelopes and interlocks.
+2. **Standards-first data and interface planes.** How equipment-native protocols (SECS/GEM, SEMI EDA, OPC UA, high-rate PLC/CNC telemetry) connect to agent-facing interfaces (MCP, safety kernels) without semantic loss at collection or silent tag-provenance failures.
+3. **Evaluation and world-model verification.** Whether offline replay gates, sealed OOD splits, and JEPA-family latent world models (evaluated strictly as surprise-score channels against deterministic SPC baselines) can measurably separate genuine capability from proxy exploitation — treated as measurable rather than settled.
 
-**Inference & serving** — vLLM, SGLang, quantization, guided decoding, customer-controlled on-premise deployment
+---
 
-**Agent systems** — MCP tool orchestration, multi-step execution harnesses, guardrails, checkpoint/rollback, solver-backed verification of agent-proposed actions
+## Selected open-source & verified work
 
-**Infrastructure** — AWS serverless (Lambda, DynamoDB, CloudFront), GCP, Cloudflare Workers/Durable Objects, Terraform, supply-chain-hardened CI (SHA-pinned actions, SLSA provenance, CodeQL, E2E gates)
+- **[LISA — Laboratory for Industrial and Scientific Agents](https://github.com/signalgap9-del/laboratory-for-industrial-and-scientific-agents)** *(independent research)* — Offline-first verification control plane and recursive improvement harness for domain agents. Includes infrastructure verification contracts, an OpenCASCADE CAD geometric oracle (`src/lisa/cad`), replayable hash-bound evidence bundles, verifier-filtered SFT/QLoRA/DPO post-training pipelines, an MCP server, and 40+ literature-grounded working documents across semiconductor equipment operations, industrial connectivity, evaluation harnesses, and world models.
+- **[NVIDIA / NVSentinel](https://github.com/NVIDIA/NVSentinel)** *(upstream contributions)* — Merged PRs [#1533](https://github.com/NVIDIA/NVSentinel/pull/1533) (post-reboot journald scanning correctness fix preserving early GPU XID fault events) and [#1535](https://github.com/NVIDIA/NVSentinel/pull/1535) (consolidated `HealthEvent` data-model reference for the fault-remediation pipeline).
+- **[LivePair](https://livepairai.com)** *(independent product)* — Autonomous video-input agent system separating continuous multimodal perception from tool-using action sessions, with tenant-isolated knowledge retrieval, MCP server, usage metering, and production deployment controls.
+- **[devin-harness](https://github.com/signalgap9-del/devin-harness)** — Deterministic operating layer for agentic repositories: lifecycle hooks, execution/file guards, action ledger, and typed review gates.
+- **[production-starter](https://github.com/signalgap9-del/production-starter)** — Supply-chain-hardened service template with SHA-pinned CI, SLSA provenance, CodeQL, Playwright E2E, and ADR workflows.
+- **[FreightScaler](https://github.com/signalgap9-del/peachtree-dispatch)** & **[US 2026/0212314 A1](https://patents.google.com/patent/US20260212314A1)** — Real-time freight risk intelligence system (AWS serverless, OR-Tools VRP, 24 ADRs) and pending US patent application on bounded-timing port-to-inland operations support.
 
-## Selected work
+---
 
-- **[LISA](https://github.com/signalgap9-del/laboratory-for-industrial-and-scientific-agents)** — Laboratory for Industrial and Scientific Agents: verification control plane for domain agents. Independent oracles, replayable evidence bundles, verifier-filtered post-training, strict pass^k promotion gates. Runs locally, on AWS/GCP/RunPod, air-gapped.
-- **Physical AI & world models** *(LISA track, active)* — world models, simulation-gated reinforcement learning, and three-frequency control boundaries for precision industrial systems. [Technical analysis](https://signalgap9-del.github.io/writing/physical-ai-control-boundaries.html).
-- **[LivePair](https://livepairai.com)** — autonomous video-input agent SaaS: continuous multimodal perception, tool-using sessions, tenant-isolated knowledge, usage metering, payment reconciliation. Built and operated solo in production.
-- **[devin-harness](https://github.com/signalgap9-del/devin-harness)** — deterministic operating layer for agentic repositories: full hook lifecycle, exec/file guards, action ledger, typed review gates.
-- **[production-starter](https://github.com/signalgap9-del/production-starter)** — supply-chain-hardened service template: SHA-pinned CI, SLSA provenance, security scanning, Playwright E2E, ADR workflows.
-- **[FreightScaler](https://github.com/signalgap9-del/peachtree-dispatch)** — real-time freight risk intelligence SaaS: AWS serverless backend, OR-Tools VRP optimization, multi-tenant quotas, 24 ADRs, promote/rollback CI/CD.
-- **[US 2026/0212314 A1](https://patents.google.com/patent/US20260212314A1)** — pending patent application: port-to-inland freight operations support with bounded forecast timing.
-- **[NVIDIA NVSentinel](https://github.com/NVIDIA/NVSentinel)** — merged PRs [#1533](https://github.com/NVIDIA/NVSentinel/pull/1533) (post-reboot journal scanning fix) and [#1535](https://github.com/NVIDIA/NVSentinel/pull/1535) (HealthEvent data-model reference).
+## Background & availability
 
-## Writing
-
-Long-form technical analysis at [signalgap9-del.github.io/writing](https://signalgap9-del.github.io/writing/) — agent harness anatomy, RLVR engineering, production agent operations, control boundaries for physical AI. Every claim traced to dated, verifiable sources.
+- M.S. Computer Science (AI specialization, in progress), Georgia Institute of Technology · B.S. Mechanical Engineering.
+- Previously built engineering-agent platforms for manufacturing design software (CAD/PLM workflows, solver-checked verification, on-premise serving) and operated carrier-grade 5G OpenStack infrastructure.
+- Open to research-engineering and applied-AI conversations across Europe (Netherlands / Germany / EU) and the US — Netherlands orientation-year (*Zoekjaar*) visa holder.
