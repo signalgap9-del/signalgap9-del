@@ -33,4 +33,4 @@ Orchestration is rapidly commoditizing; the missing layer in industrial and phys
 
 - M.S. Computer Science (AI specialization, in progress), Georgia Institute of Technology · B.S. Mechanical Engineering.
 - Previously built engineering-agent platforms for manufacturing design software (CAD/PLM workflows, solver-checked verification, on-premise serving) and operated carrier-grade 5G OpenStack infrastructure.
-- Open to applied AI engineering and agent-systems engineering conversations across Europe (Netherlands / Germany / EU) and the US; Dutch Orientation Year (*Zoekjaar*) visa expected early 2027, no NL sponsorship needed.
+- Looking for AI engineering roles across Europe (Netherlands / Germany / EU) and the US — agent tooling platforms, verifiable agent systems, post-training infrastructure; Dutch Orientation Year (*Zoekjaar*) visa expected early 2027, no NL sponsorship needed.
