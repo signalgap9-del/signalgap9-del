@@ -1,6 +1,6 @@
 # Yunseop Im
 
-AI Engineer (**ingkle**, starting Jan 2027) building the ML and agent layer on ingkle's on-premise NAZARE / NAVIS platform for autonomous process operation of ultrasonic-assisted CNC precision machining lines producing brittle semiconductor equipment parts (SiC, alumina ceramics, quartz) under Korean national government-funded R&D programs: multivariate time-series FDC/PHM (spectral filtering, air-cut segmentation, change-point detection, diamond-tool wear and RUL estimation) and constrained supervisory control (solver-verified run-to-run parameter adjustments executed via OPC UA / PLCs under HITL approval).
+AI Engineer (**ingkle**, starting Jan 2027) building the LLM agent and ML systems layer on ingkle's on-premise NAZARE / NAVIS platform for autonomous process operation of ultrasonic-assisted CNC machining lines producing brittle semiconductor equipment parts (SiC, alumina ceramics, quartz) under Korean national R&D programs: Python/PyTorch multivariate time-series ML & anomaly detection/RUL, tool-calling diagnostic agents (MCP, RAG over telemetry & technical docs), evaluation harnesses & offline replay, and SMT/solver-verified guardrails gating HITL actuation via OPC UA / PLCs on closed-network Kubernetes.
 
 Independent work focuses on **verification-first agent systems and post-training infrastructure**: solver-checked action envelopes, execution-validated data curation (RLVR), standards-first equipment data planes, and deterministic operating harnesses around coding and engineering agents.
 
