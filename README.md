@@ -1,6 +1,6 @@
 # Yunseop Im
 
-AI Engineer (**ingkle**, starting Jan 2027) building the agent layer for autonomous process operation of precision machining lines producing brittle, hard-to-cut semiconductor equipment parts (SiC, alumina ceramics, quartz; ultrasonic-assisted machining) under Korean national government-funded R&D programs: process-state diagnosis and tool-wear prediction over high-rate CNC/PLC telemetry, ontology-grounded reasoning, and solver/envelope-verified parameter actions executed through PLCs under human approval.
+AI Engineer (**ingkle**, starting Jan 2027) building the agent layer for autonomous process operation of precision machining lines producing brittle, hard-to-cut semiconductor equipment parts (SiC, alumina ceramics, quartz; ultrasonic-assisted machining) under Korean national government-funded R&D programs: process-state diagnosis and tool-wear prediction over high-rate CNC/PLC telemetry, cutting-regime and machine-state modeling, and solver/envelope-verified parameter actions executed through PLCs under human approval.
 
 Independent work focuses on **verification-first agent systems and post-training infrastructure**: solver-checked action envelopes, execution-validated data curation (RLVR), standards-first equipment data planes, and deterministic operating harnesses around coding and engineering agents.
 
