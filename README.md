@@ -1,8 +1,8 @@
 # Yunseop Im
 
-AI Engineer (**ingkle**, starting Jan 2027) working on physical AI for autonomous process operation of precision machining lines producing hard-to-cut semiconductor equipment parts (SiC, alumina ceramics, quartz; ultrasonic-assisted machining) under Korean national government-funded R&D programs: process-state diagnosis over high-rate CNC/PLC telemetry, solver/envelope-verified parameter adjustments executed under human approval, and pilot validation toward production operation.
+AI Engineer (**ingkle**, starting Jan 2027) building the agent layer for autonomous process operation of precision machining lines producing brittle, hard-to-cut semiconductor equipment parts (SiC, alumina ceramics, quartz; ultrasonic-assisted machining) under Korean national government-funded R&D programs: process-state diagnosis and tool-wear prediction over high-rate CNC/PLC telemetry, ontology-grounded reasoning, and solver/envelope-verified parameter actions executed through PLCs under human approval.
 
-Independent research focuses on **verification-first industrial agent systems**: keeping probabilistic models outside real-time control loops, grounding agent reasoning in standards-first equipment data planes, and requiring independent machine-checkable verification before any model output is acted on or promoted into post-training.
+Independent work focuses on **verification-first agent systems and post-training infrastructure**: solver-checked action envelopes, execution-validated data curation (RLVR), standards-first equipment data planes, and deterministic operating harnesses around coding and engineering agents.
 
 [Site & Writing](https://signalgap9-del.github.io) · [Research Program](https://signalgap9-del.github.io/research/) · [Resume](https://signalgap9-del.github.io/resume.html) · [LinkedIn](https://www.linkedin.com/in/yunseop-im-207a7215a/)
 
@@ -31,6 +31,6 @@ Orchestration is rapidly commoditizing; the missing layer in industrial and phys
 
 ## Background & availability
 
-- M.S. Computer Science (AI specialization, in progress), Georgia Institute of Technology · B.S. Mechanical Engineering.
-- Previously built engineering-agent platforms for manufacturing design software (CAD/PLM workflows, solver-checked verification, on-premise serving) and operated carrier-grade 5G OpenStack infrastructure.
+- M.S. Computer Science (AI specialization, Mar 2027), Georgia Institute of Technology · B.S. Mechanical Engineering.
+- Previously built and owned the applied AI layer for a manufacturing-design startup (Temporal-orchestrated CAD/PLM agents, YOLO + VLM parsing of P&IDs/2D drawings, automated English owner technical-comment resolution and PCF review behind human-approval gates, ontology-backed Kafka/Dagster/dbt/DuckDB platform, Cedar policy gates, air-gapped k3s/vLLM deployment) and operated carrier-grade 5G OpenStack infrastructure.
 - Looking for AI engineering roles across Europe (Netherlands / Germany / EU) and the US — agent tooling platforms, verifiable agent systems, post-training infrastructure; Dutch Orientation Year (*Zoekjaar*) visa expected early 2027, no NL sponsorship needed.
